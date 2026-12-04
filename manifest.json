@@ -1,0 +1,9 @@
+{
+  "id": "sayu-repo-skill-tree",
+  "name": "Sayu Repo Skill Tree",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Shows the folders (repositories) inside a chosen folder as a skill tree grouped by its README, with two file panes for copy, move, rename and delete.",
+  "author": "gyogy6",
+  "isDesktopOnly": true
+}
